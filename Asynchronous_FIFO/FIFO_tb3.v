@@ -67,4 +67,10 @@ module FIFOTop_tb();
         $finish;
     end
 
+    // Waveform dump
+    initial begin
+        $dumpfile("FIFO_tb3.vcd");
+        $dumpvars;
+    end
+
 endmodule

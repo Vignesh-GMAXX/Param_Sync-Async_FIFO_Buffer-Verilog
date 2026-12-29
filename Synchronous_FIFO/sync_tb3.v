@@ -87,4 +87,10 @@ module sync_tb3;
     #40 $finish;
   end
 
+  // Waveform dump
+  initial begin
+    $dumpfile("sync_tb3.vcd");
+    $dumpvars;
+  end
+
 endmodule

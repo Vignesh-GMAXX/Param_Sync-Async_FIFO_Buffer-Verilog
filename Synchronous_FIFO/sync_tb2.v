@@ -82,7 +82,7 @@ module sync_tb;
 
   // Waveform dump
   initial begin
-    $dumpfile("fifoSync_tb.vcd");
+    $dumpfile("sync_tb2.vcd");
     $dumpvars;
   end
 

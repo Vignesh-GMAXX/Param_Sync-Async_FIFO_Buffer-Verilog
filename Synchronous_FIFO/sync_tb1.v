@@ -80,5 +80,10 @@ module sync_tb;
     #40 $finish;
   end
 
+  // Waveform dump
+  initial begin
+    $dumpfile("sync_tb1.vcd");
+    $dumpvars;
+  end
 
 endmodule

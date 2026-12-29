@@ -21,15 +21,16 @@ module sync_tb;
 
   // Instantiate the FIFO
   FIFO_Sync #(
-    .DEPTH(DEPTH),
-    .WIDTH(WIDTH)
+    .FIFO_DEPTH(DEPTH),
+    .DATA_WIDTH(WIDTH)
   ) dut (
     .clk(clk),
-    .rstN(rstN),
-    .wrEn(wrEn),
-    .rdEn(rdEn),
-    .dataIn(dataIn),
-    .dataOut(dataOut),
+    .rst_n(rstN),
+    .cs(1'b1),
+    .wr_en(wrEn),
+    .rd_en(rdEn),
+    .data_in(dataIn),
+    .data_out(dataOut),
     .empty(empty),
     .full(full)
   );
